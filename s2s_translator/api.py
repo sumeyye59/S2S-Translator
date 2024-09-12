@@ -26,9 +26,9 @@ api = Flask(__name__)
 
 # api.config['MYSQL_HOST'] = 'localhost'
 # api.config['MYSQL_USER'] = 'root'
-# api.config['MYSQL_PASSWORD'] = '1234'
+# api.config['MYSQL_PASSWORD'] = ''
 # api.config['MYSQL_DB'] = 'languages'
-# api.config['MYSQL_PORT'] = 3306
+# api.config['MYSQL_PORT'] = 
 # mysql = MySQL(api)
 
 def text_to_speech(text, lang, gender):
