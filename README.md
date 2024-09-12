@@ -1,6 +1,6 @@
 # S2S Translator
   speech to speech translation application
-##1.	Set up a virtual environment:
+## 1.	Set up a virtual environment:
 python3 -m venv env
 source env/bin/activate  # On Windows use `env\Scripts\activate`
 2.	Install the required Python packages:
